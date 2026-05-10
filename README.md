@@ -31,9 +31,9 @@ Run from the project root.
 
 ### Dependencies
 
-- [Verilator](https://verilator.org) — for simulation
-- [Yosys](https://yosyshq.net/yosys/) — for synthesis and schematic generation
-- [Graphviz](https://graphviz.org) (`dot`) — for rendering SVG schematics
+- [Verilator](https://verilator.org) for simulation
+- [Yosys](https://yosyshq.net/yosys/) for synthesis and schematic generation
+- [Graphviz](https://graphviz.org) (`dot`) for rendering SVG schematics
 
 ## SPI modes
 

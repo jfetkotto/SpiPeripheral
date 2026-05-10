@@ -1,27 +1,25 @@
-/*
-*  SpiPeripheral
-*
-*  PICO == MOSI
-*  POCI == MISO
-*
-*  Modes:
-*    Mode | Clock Polarity | Clock Phase
-*    0    |              0 |           0
-*    1    |              0 |           1
-*    2    |              1 |           0
-*    3    |              1 |           1
-*/
+//  SpiPeripheral
+//
+//  PICO == MOSI
+//  POCI == MISO
+//
+//  Modes:
+//    Mode | Clock Polarity | Clock Phase
+//    0    |              0 |           0
+//    1    |              0 |           1
+//    2    |              1 |           0
+//    3    |              1 |           1
 
 module SpiPeripheral
     #(parameter int unsigned SPI_MODE = 0
     )(input  logic i_arst
     , input  logic i_clk
-    /* Peripheral interface */
+    // Peripheral interface
     , input  logic i_txValid
     , input  logic [7:0] i_txData
     , output logic o_rxValid
     , output logic [7:0] o_rxData
-    /* SPI interface */
+    // SPI interface
     , input  logic i_spiClk
     , input  logic i_spiPico
     , input  logic i_spiCs_n
